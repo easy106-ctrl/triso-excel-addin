@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:type="TaskPaneApp">
+  <Id>aab04702-1eba-4c78-9f0a-28e32801d04c</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>TRISO cost model</ProviderName>
+  <DefaultLocale>ko-KR</DefaultLocale>
+  <DisplayName DefaultValue="TRISO 공정 병목 분석"/>
+  <Description DefaultValue="BottomUp 시트와 연결된 TRISO 공정 병목 · 장비 비용 분석 작업창"/>
+  <IconUrl DefaultValue="https://YOUR-GITHUB-ID.github.io/triso-excel-addin/assets/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://YOUR-GITHUB-ID.github.io/triso-excel-addin/assets/icon-64.png"/>
+  <SupportUrl DefaultValue="https://YOUR-GITHUB-ID.github.io/triso-excel-addin/taskpane.html"/>
+  <Hosts>
+    <Host Name="Workbook"/>
+  </Hosts>
+  <Requirements>
+    <Sets DefaultMinVersion="1.1">
+      <Set Name="ExcelApi" MinVersion="1.9"/>
+    </Sets>
+  </Requirements>
+  <DefaultSettings>
+    <SourceLocation DefaultValue="https://YOUR-GITHUB-ID.github.io/triso-excel-addin/taskpane.html"/>
+  </DefaultSettings>
+  <Permissions>ReadWriteDocument</Permissions>
+</OfficeApp>
